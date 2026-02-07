@@ -4,7 +4,7 @@
 
 ## 📍 Contact Information
 - **Location:** Riyadh, Saudi Arabia | Cairo, Egypt
-- **Phone:** +966570071219 | +201023428044 | +201227048805
+- **Phone:** +966570071219 | +201023428044
 - **Email:** [HishamFadlallah25@gmail.com](mailto:HishamFadlallah25@gmail.com)
 
 ## 🌐 About Me
