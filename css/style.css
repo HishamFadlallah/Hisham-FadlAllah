@@ -311,70 +311,98 @@ button {
 .slider {
     background-image: url(../img/169digitaltransformation-1170x600.jpg);
     background-size: cover;
-    align-content: center;
+    background-position: center;
+    background-attachment: fixed;
     height: calc(100vh - 60px);
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 47, 49, 0.85) 0%, rgba(56, 207, 122, 0.3) 100%);
+    z-index: 1;
+}
+
+.slider .container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
 }
 
 .slider .slider-intro {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    max-width: 100%;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
-.slider .slider-intro div.wight {
-    background-color: #ffffffc0;
-    border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.425);
-    margin: auto;
-    box-sizing: border-box;
-    width: fit-content;
-}
-
-.wight01 {
-    border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.425);
-    margin: 15px;
-    box-sizing: border-box;
-    padding-left: 20px;
-    padding-right: 20px;
-}
-
-.slider .slider-intro div div {
-    padding-left: 10px;
-    padding-right: 10px;
-}
-
-.slider .slider-intro h1 {
-    margin: auto;
-    width: fit-content;
-    color: #5D698C;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
+.slider .slider-intro .hero-name {
+    color: #38CF7A;
+    font-size: 38px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 5px;
     margin-bottom: 20px;
-    display: block;
-    font-size: 20px;
-    font-weight: bold;
-    text-transform: capitalize;
-    text-align: center;
+    display: inline-block;
+    padding: 8px 16px;
+    border-bottom: 2px solid rgba(56, 207, 122, 0.5);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    animation: fadeInDown 1s ease-out;
 }
 
-.slider p {
-    margin: auto;
-    width: fit-content;
+.slider .slider-intro .hero-title {
     color: #ffffff;
-    display: block;
-    font-size: 40px;
-    font-weight: bold;
-    text-transform: capitalize;
-    margin: auto;
-    margin-left: 10px;
-    margin-right: 10px;
-    text-align: center;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    animation: fadeInUp 1s ease-out 0.3s forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .slider .slider-intro .hero-title {
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    .slider .slider-intro .hero-name {
+        font-size: 24px;
+        letter-spacing: 3px;
+    }
 }
 
 /* end header  */
